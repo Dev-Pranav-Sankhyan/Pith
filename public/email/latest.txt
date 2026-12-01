@@ -1,4 +1,4 @@
-PITH · 2026-11-30
+PITH · 2026-12-01
 The five shifts that matter today.
 
 1. Infrastructure Standard Introduced to Reduce Multi-Cloud Tool Lock-In
